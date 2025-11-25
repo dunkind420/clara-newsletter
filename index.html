@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Primary Meta Tags -->
+    <title>CLARA Insights | The Weekly Intelligence Briefing for Healthcare Leaders</title>
+    <meta name="title" content="CLARA Insights | The Weekly Intelligence Briefing for Healthcare Leaders" />
+    <meta name="description" content="Discover how Voice AI is reclaiming 20 hours a week per provider and automating the front desk. Join 15,000+ providers nationwide receiving actionable healthcare insights every Tuesday." />
+    <meta name="keywords" content="healthcare AI, voice AI, medical practice automation, physician burnout, SOAP notes, healthcare newsletter, CLARA, clinical workflows, medical billing automation" />
+    <meta name="author" content="CLARA Insights" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://clara-insights.com/" />
+    <meta property="og:title" content="CLARA Insights | Never Miss a Trend. Never Lose Revenue." />
+    <meta property="og:description" content="The weekly intelligence briefing for healthcare leaders. Discover how Voice AI is reclaiming 20 hours a week per provider and automating the front desk." />
+    <meta property="og:image" content="https://clara-insights.com/og-image.jpg" />
+    <meta property="og:site_name" content="CLARA Insights" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://clara-insights.com/" />
+    <meta property="twitter:title" content="CLARA Insights | Healthcare Voice AI Newsletter" />
+    <meta property="twitter:description" content="Join 15,000+ providers nationwide receiving actionable healthcare insights every Tuesday. Never miss a trend. Never lose revenue." />
+    <meta property="twitter:image" content="https://clara-insights.com/twitter-image.jpg" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Additional Meta -->
+    <meta name="theme-color" content="#6366f1" />
+    <link rel="canonical" href="https://clara-insights.com/" />
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Structured Data (JSON-LD) for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "CLARA Insights",
+      "url": "https://clara-insights.com",
+      "description": "The weekly intelligence briefing for healthcare leaders. Discover how Voice AI is reclaiming 20 hours a week per provider.",
+      "publisher": {
+        "@type": "Organization",
+        "name": "CLARA Insights",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://clara-insights.com/logo.png"
+        },
+        "sameAs": [
+          "https://twitter.com/clara-insights",
+          "https://linkedin.com/company/clara-insights"
+        ]
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "NewsletterService",
+      "name": "CLARA Insights Newsletter",
+      "description": "Weekly intelligence briefing for healthcare leaders covering Voice AI, clinical automation, and practice growth strategies.",
+      "provider": {
+        "@type": "Organization",
+        "name": "CLARA Insights"
+      },
+      "audience": {
+        "@type": "Audience",
+        "audienceType": "Healthcare Professionals"
+      },
+      "inLanguage": "en-US",
+      "isAccessibleForFree": true
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How often is CLARA Insights published?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "CLARA Insights is published every Tuesday morning at 7:00 AM EST. You'll receive actionable healthcare insights to start your week informed and ahead of the curve."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the newsletter really free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes! CLARA Insights is completely free for all healthcare professionals. No hidden fees, no credit card required."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I unsubscribe at any time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. Every email includes an unsubscribe link at the bottom. You can opt out with a single click, no questions asked."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                50: '#f0f9ff',
+                100: '#e0f2fe',
+                500: '#6366f1', // Shifted to Indigo/Purple based on screenshot
+                600: '#4f46e5',
+                700: '#4338ca',
+                900: '#312e81',
+              }
+            },
+            animation: {
+              'blob': 'blob 7s infinite',
+              'shimmer': 'shimmer 2s linear infinite',
+            },
+            keyframes: {
+              blob: {
+                '0%': { transform: 'translate(0px, 0px) scale(1)' },
+                '33%': { transform: 'translate(30px, -50px) scale(1.1)' },
+                '66%': { transform: 'translate(-20px, 20px) scale(0.9)' },
+                '100%': { transform: 'translate(0px, 0px) scale(1)' },
+              },
+              shimmer: {
+                from: { transform: 'translateX(-100%)' },
+                to: { transform: 'translateX(100%)' },
+              }
+            },
+          },
+        },
+      }
+    </script>
+  <script type="importmap">
+{
+  "imports": {
+    "react-markdown": "https://aistudiocdn.com/react-markdown@^10.1.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body class="bg-[#030712] text-slate-50 antialiased selection:bg-brand-500 selection:text-white">
+    <div id="root"></div>
+  <script type="module" src="/index.tsx"></script>
+</body>
+</html>
